@@ -7,7 +7,7 @@ from pathlib import Path
 from alembic import context
 from app.core.config import get_settings
 from app.db.base import Base
-from app.db.models import AuditLog  # noqa: F401
+from app.db.models import AuditLog, Repository, RepositorySnapshot  # noqa: F401
 from sqlalchemy import pool
 from sqlalchemy.engine import Connection, make_url
 from sqlalchemy.ext.asyncio import async_engine_from_config
