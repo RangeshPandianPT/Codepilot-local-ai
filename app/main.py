@@ -8,6 +8,7 @@ import structlog
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
 
+from app.api.v1.repos import router as repos_router
 from app.api.v1.system import router as system_router
 from app.core.config import get_settings
 from app.core.exceptions import AppException
@@ -62,6 +63,7 @@ def create_app() -> FastAPI:
         )
 
     application.include_router(system_router, prefix="/api/v1")
+    application.include_router(repos_router, prefix="/api/v1")
     return application
 
 
