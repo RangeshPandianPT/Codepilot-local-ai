@@ -1510,12 +1510,12 @@ flowchart LR
 - [x] Implement typed exception hierarchy & FastAPI `/health` endpoint (`DONE`)
 - [x] Establish `tests/unit` pytest harness (`DONE`)
 
-### Phase 2: Git and Repository Management — `[NOT STARTED]`
+### Phase 2: Git and Repository Management — `[DONE]`
 *Dependencies: Phase 1 | Deliverable: Repository connection & discovery module*
-- [ ] Implement OS keyring GitHub PAT storage & validation (`NOT STARTED`)
-- [ ] Implement `RepositoryManager` & `GitOps` (local register, clone, branches, commits) (`NOT STARTED`)
-- [ ] Implement `.gitignore`-aware `StructureAnalyzer` (languages, frameworks, entry points) (`NOT STARTED`)
-- [ ] Expose `/api/v1/repos` endpoints & unit tests (`NOT STARTED`)
+- [x] Implement OS keyring GitHub PAT storage & validation (`DONE`)
+- [x] Implement `RepositoryManager` & `GitOps` (local register, clone, branches, commits) (`DONE`)
+- [x] Implement `.gitignore`-aware `StructureAnalyzer` (languages, frameworks, entry points) (`DONE`)
+- [x] Expose `/api/v1/repos` endpoints & unit tests (`DONE`)
 
 ### Phase 3: Source Code Parsing and AST Analysis — `[NOT STARTED]`
 *Dependencies: Phase 2 | Deliverable: Structured source code analysis engine*
